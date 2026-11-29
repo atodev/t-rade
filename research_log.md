@@ -93,3 +93,21 @@ Block-bootstrap 90% range of (rule Sharpe - hold Sharpe) includes zero for every
 Average-length check (12 coins): N=50 Sharpe 1.05, N=100..300 0.65-0.77. N=50 was seen after the fact; not a finding.
 Result: NO EVIDENCE of beating buy-and-hold. Some rules fell less, with less time in the market; falls remain 47-70%.
 Not wired into autotest.py or main.py.
+
+## Round 7 — single-coin range trading, XRP (2026-11-30)
+Observation: XRP mostly 0.90-0.95 recently. Context: 1.55 within 60 days, low 0.86; 90% of last-14-day closes 0.905-0.984.
+15m x 730d, 72 rolling-range rules (buy low quantile, sell high quantile, stop, only when flat), costs included.
+Positive on first 2/3: 0/72; positive on last 1/3: 17/72; positive on both: 0. Median -0.89% (train), -0.52% (test) per trade.
+Time of day (UTC): no stable pattern (hourly profile correlation 0.33 between years; one hour with clear drift, in year 1 only).
+Fixed 0.905/0.945 over the last 14 days (levels picked with hindsight): stop .885 → -2.4, -2.4, +4.3, +4.3%.
+Result: history does NOT support it. Run as a 1-week PAPER experiment (range_trade.py: buy .905, sell .945, stop .885).
+
+## Round 8 — does XRP follow BTC with a delay? (2026-11-30)
+1m x 90d, 1s x 7d, 5m x 730d.
+Same-moment correlation 0.77-0.80 (1-15m). BTC now vs XRP 1 bar later: -0.002 (1m), -0.016 (5m), +0.004 (15m).
+At 1s: BTC leads by 1s +0.115, but XRP leads BTC by 1s +0.092; both gone within about 3-5s.
+BTC +0.2% in 5s (n=38, 7d): XRP had already moved +0.205%; later gains <= 0.11% gross, below the 0.25% round trip.
+Lead found while scanning many variants (90d): BTC +0.3% in 5m with XRP lagging, hold 60m. Rechecked on the earlier
+~21 months: n=452, gross +0.119%, net -0.131%/trade, t(by day) +1.77. The +0.6% version: n=50, net +0.039%, t +0.47,
+negative in the first of the sub-periods.
+Result: FAIL. They move together; no delay big enough to trade after costs.

@@ -24,6 +24,7 @@ import csv
 from datetime import datetime, timedelta
 from dotenv import load_dotenv
 from risk import live_enabled_by_user
+import range_trade
 
 load_dotenv()
 TELEGRAM_TOKEN  = os.getenv("TELEGRAM_TOKEN")
@@ -592,6 +593,9 @@ msg = f"""📊 t-rade DAILY EXECUTIVE SUMMARY — {today}
   Best hour:   {an['best_hour']}
   Best risk band: {an['best_risk']}
   Best hold time: {an['best_hold']}
+
+━━━ XRP EXPERIMENT ━━━
+{range_trade.summary(range_trade.load())}
 
 ━━━ ACTIVE vs INACTIVE ━━━
 {activity_str}

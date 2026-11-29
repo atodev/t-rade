@@ -18,6 +18,7 @@ from queue import Queue
 from ai_engine import AIStrategyEngine
 from risk import RiskManager, live_enabled_by_user
 import analytics
+import range_trade
 import urllib.request
 import json as _json
 from datetime import datetime, timedelta, timezone
@@ -512,10 +513,78 @@ def sell(asset, qty, is_trade):
         status_queue.put(f"Simulated SELL: {asset} qty={qty}")
         return None
 
+range_view = False          # True while the single-coin experiment is driving the screen
+
+def run_range_experiment(percent_var=None, in_trade_var=None):
+    """One poll of the XRP range experiment. PAPER ONLY: this path never calls buy() or sell()."""
+    global in_trade, trade, current_buyprice, current_qty, currently_analyzing_asset, range_view, poll_sleep
+    range_view = True
+    trade = False
+    poll_sleep = 10
+    currently_analyzing_asset = range_trade.SYMBOL
+    state, events = range_trade.step(client)
+
+    for e in events:
+        if e["type"] == "started":
+            msg = (f"XRP range experiment started (paper): buy ${range_trade.BUY} / sell ${range_trade.SELL} / "
+                   f"stop ${range_trade.STOP}, ends {e['ends']:%d %b %H:%M} UTC. Multi-coin strategy on hold.")
+        elif e["type"] == "buy":
+            msg = f"🔵 PAPER BUY XRP at ${e['price']:.4f} ({e['time']:%d %b %H:%M} UTC)"
+        elif e["type"] == "sell":
+            icon = "✔ PROFIT" if e["ret"] > 0 else "✘ LOSS"
+            msg = (f"{icon} XRP paper {e['reason']}: ${e['buy_price']:.4f} → ${e['price']:.4f} "
+                   f"({e['ret'] * 100:+.2f}%, ${e['pnl']:+.2f}) after {e['hours']:.1f}h | cash ${e['cash']:.2f}")
+        else:
+            msg = "XRP experiment finished. Multi-coin strategy resumes.\n" + range_trade.summary(state)
+        status_queue.put(msg)
+        won = e["type"] == "sell" and e["ret"] > 0
+        telegram_notify(msg, sound=won)
+        if won:
+            status_queue.put("!PROFIT!")
+
+    # chart: 15-minute candles for the last day, so the range is visible
+    df = getminutedata(range_trade.SYMBOL, "15m", str(15 * (96 + 21)), 9, 21)
+    price = float(df.Close.iloc[-1]) if not df.empty else None
+    if not df.empty:
+        df[["Close", "SMA_fast", "SMA_slow", "Volume"]].astype(float).to_sql("coin", engine2, if_exists="replace", index=False)
+
+    pos = state["position"]
+    if pos:
+        pd.DataFrame([range_trade.STOP, range_trade.SELL, pos["price"], range_trade.SYMBOL, pos["price"]]
+                     ).to_sql("coin", engine, if_exists="replace", index=False)
+        current_buyprice = pos["price"]
+        current_qty = pos["cash_in"] / pos["price"]
+    else:
+        current_buyprice, current_qty = 0.0, 0
+    in_trade = pos is not None
+
+    if percent_var:
+        percent_var.set(f"XRP: ${price:.4f}" if price else "XRP: --")
+    if in_trade_var:
+        in_trade_var.set(f"Paper buy: {pos['price']:.4f}\nSell {range_trade.SELL} / stop {range_trade.STOP}"
+                         if pos else f"Not in trade\nBuy at {range_trade.BUY}")
+    note = "holding" if pos else range_trade.waiting_reason(state)
+    if note != _last_range_note[0]:
+        _last_range_note[0] = note
+        status_queue.put(f"XRP experiment: {note}")
+
+    if state["finished"]:
+        range_view = False
+        in_trade = False
+        currently_analyzing_asset = ""
+    else:
+        time.sleep(5)               # trading_loop adds another 5s
+
+_last_range_note = [None]
+
 def strategy(SL=None, Target=None, percent_var=None, risk_var=None, in_trade_var=None, force_sim=False):
     global lc, pc, adjm, trade, last_asset, call_count, usdt_bal, consec_lc, consec_pc, df_log, total_pnl, total_adjm, sim_pnl
     global currently_analyzing_asset, analysis_count, current_sl, current_target, current_ma_fast, current_ma_slow
-    global in_trade, current_buyprice, current_qty
+    global in_trade, current_buyprice, current_qty, range_view
+    if range_trade.is_active():        # single-coin experiment replaces the multi-coin strategy
+        run_range_experiment(percent_var=percent_var, in_trade_var=in_trade_var)
+        return
+    range_view = False
     if in_trade:                       # never open a second position
         status_queue.put("Position already open — not scanning for another.")
         time.sleep(10)
@@ -1367,7 +1436,7 @@ def start_idle_pattern(root, parent, bg):
 
     def tick():
         try:
-            if in_trade:
+            if in_trade or range_view:
                 if st["shown"]:
                     cv.place_forget()
                     st["shown"] = False
@@ -1669,6 +1738,12 @@ def animate_graph(i, ax, canvas, args):
     else:
         # No open position: show the coin currently being scanned (no stale SL/TP lines)
         asset = f"Scanning: {currently_analyzing_asset or '…'}  (no open position)"
+    if range_view:
+        asset = f"{range_trade.SYMBOL} experiment (paper), 15m — {'holding' if in_trade else 'waiting to buy'}"
+        if not in_trade:
+            ax.axhline(y=range_trade.BUY, color="#2ca02c", linestyle="dashed", label=f"Buy {range_trade.BUY}")
+        ax.axhline(y=range_trade.SELL, color="#9467bd", linestyle="dashed", label=f"Sell {range_trade.SELL}")
+        ax.axhline(y=range_trade.STOP, color="#d62728", linestyle="dotted", label=f"Stop {range_trade.STOP}")
     ax.plot(price_df.index, price_df['Close'], label="Price")
     if 'SMA_fast' in price_df.columns:
         ax.plot(price_df.index, price_df['SMA_fast'], label="SMA 9", color="#17becf", linewidth=1, alpha=0.8)
