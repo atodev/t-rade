@@ -1,6 +1,6 @@
 # Strategy Log
 
-_Updated: 2026-12-03 15:59:10_
+_Updated: 2026-12-03 16:59:20_
 
 ## ✗ Cycle-1 — 2026-11-30 10:34
 - **Params**: SL=0.99, Target=1.016, MA(9/21)
@@ -37091,6 +37091,486 @@ _Updated: 2026-12-03 15:59:10_
 - **Status**: below target
 
 ## ✗ Cycle-4637 — 2026-12-03 15:59
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4638 — 2026-12-03 16:00
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4639 — 2026-12-03 16:01
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4640 — 2026-12-03 16:02
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4641 — 2026-12-03 16:03
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4642 — 2026-12-03 16:04
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4643 — 2026-12-03 16:05
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4644 — 2026-12-03 16:06
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4645 — 2026-12-03 16:07
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4646 — 2026-12-03 16:08
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4647 — 2026-12-03 16:09
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4648 — 2026-12-03 16:10
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4649 — 2026-12-03 16:11
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4650 — 2026-12-03 16:12
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4651 — 2026-12-03 16:13
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4652 — 2026-12-03 16:14
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4653 — 2026-12-03 16:15
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4654 — 2026-12-03 16:16
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4655 — 2026-12-03 16:17
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4656 — 2026-12-03 16:18
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4657 — 2026-12-03 16:19
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4658 — 2026-12-03 16:20
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4659 — 2026-12-03 16:21
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4660 — 2026-12-03 16:22
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4661 — 2026-12-03 16:23
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4662 — 2026-12-03 16:24
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4663 — 2026-12-03 16:25
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4664 — 2026-12-03 16:26
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4665 — 2026-12-03 16:27
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4666 — 2026-12-03 16:28
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4667 — 2026-12-03 16:29
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4668 — 2026-12-03 16:30
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4669 — 2026-12-03 16:31
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4670 — 2026-12-03 16:32
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4671 — 2026-12-03 16:33
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4672 — 2026-12-03 16:34
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4673 — 2026-12-03 16:35
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4674 — 2026-12-03 16:36
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4675 — 2026-12-03 16:37
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4676 — 2026-12-03 16:38
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4677 — 2026-12-03 16:39
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4678 — 2026-12-03 16:40
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4679 — 2026-12-03 16:41
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4680 — 2026-12-03 16:42
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4681 — 2026-12-03 16:43
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4682 — 2026-12-03 16:44
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4683 — 2026-12-03 16:45
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4684 — 2026-12-03 16:46
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4685 — 2026-12-03 16:47
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4686 — 2026-12-03 16:48
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4687 — 2026-12-03 16:49
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4688 — 2026-12-03 16:50
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4689 — 2026-12-03 16:51
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4690 — 2026-12-03 16:52
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4691 — 2026-12-03 16:53
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4692 — 2026-12-03 16:54
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4693 — 2026-12-03 16:55
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4694 — 2026-12-03 16:56
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4695 — 2026-12-03 16:57
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4696 — 2026-12-03 16:58
+- **Params**: SL=0.988, Target=1.018, MA(9/21)
+- **Win Rate**: 16.0% (32W / 168L)
+- **Avg PnL/trade**: $0.0000
+- **Current Equity**: $11.80
+- **Projected 7d Equity**: $11.80
+- **Status**: below target
+
+## ✗ Cycle-4697 — 2026-12-03 16:59
 - **Params**: SL=0.988, Target=1.018, MA(9/21)
 - **Win Rate**: 16.0% (32W / 168L)
 - **Avg PnL/trade**: $0.0000
