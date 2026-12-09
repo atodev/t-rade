@@ -55648,3 +55648,123 @@
 [2026-12-10 07:58:08] Waiting for 5 more trades before switching params (0/5 collected).
 [2026-12-10 07:59:08] Eval #14193 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
 [2026-12-10 07:59:09] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:00:09] Eval #14194 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:00:09] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:01:09] Eval #14195 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:01:10] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:02:10] Eval #14196 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:02:10] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:03:10] Eval #14197 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:03:10] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:04:10] Eval #14198 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:04:10] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:05:10] Eval #14199 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:05:11] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:06:11] Eval #14200 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:06:11] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:07:11] Eval #14201 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:07:12] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:08:12] Eval #14202 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:08:12] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:09:12] Eval #14203 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:09:12] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:10:12] Eval #14204 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:10:13] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:11:13] Eval #14205 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:11:13] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:12:13] Eval #14206 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:12:13] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:13:14] Eval #14207 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:13:14] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:14:14] Eval #14208 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:14:14] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:15:14] Eval #14209 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:15:14] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:16:15] Eval #14210 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:16:15] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:17:15] Eval #14211 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:17:16] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:18:16] Eval #14212 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:18:16] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:19:16] Eval #14213 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:19:16] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:20:16] Eval #14214 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:20:16] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:21:16] Eval #14215 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:21:17] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:22:17] Eval #14216 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:22:17] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:23:17] Eval #14217 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:23:18] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:24:18] Eval #14218 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:24:18] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:25:18] Eval #14219 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:25:18] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:26:19] Eval #14220 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:26:19] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:27:19] Eval #14221 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:27:19] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:28:20] Eval #14222 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:28:20] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:29:20] Eval #14223 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:29:21] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:30:21] Eval #14224 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:30:21] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:31:21] Eval #14225 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:31:22] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:32:22] Eval #14226 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:32:22] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:33:22] Eval #14227 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:33:23] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:34:23] Eval #14228 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:34:23] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:35:23] Eval #14229 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:35:24] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:36:24] Eval #14230 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:36:24] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:37:24] Eval #14231 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:37:24] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:38:25] Eval #14232 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:38:25] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:39:25] Eval #14233 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:39:25] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:40:25] Eval #14234 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:40:26] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:41:26] Eval #14235 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:41:26] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:42:26] Eval #14236 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:42:26] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:43:26] Eval #14237 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:43:26] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:44:26] Eval #14238 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:44:27] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:45:27] Eval #14239 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:45:27] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:46:27] Eval #14240 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:46:27] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:47:27] Eval #14241 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:47:27] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:48:27] Eval #14242 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:48:28] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:49:28] Eval #14243 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:49:28] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:50:28] Eval #14244 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:50:28] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:51:29] Eval #14245 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:51:29] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:52:29] Eval #14246 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:52:29] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:53:29] Eval #14247 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:53:29] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:54:30] Eval #14248 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:54:30] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:55:30] Eval #14249 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:55:30] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:56:30] Eval #14250 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:56:30] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:57:30] Eval #14251 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:57:31] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:58:31] Eval #14252 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:58:32] Waiting for 5 more trades before switching params (0/5 collected).
+[2026-12-10 08:59:32] Eval #14253 | SL=0.988 TP=1.018 MA(9/21) | WR=16.5% AvgPnL=$0.0000 | Proj7d=$11.80 (need $118.00)
+[2026-12-10 08:59:33] Waiting for 5 more trades before switching params (0/5 collected).
