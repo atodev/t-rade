@@ -111,3 +111,11 @@ Lead found while scanning many variants (90d): BTC +0.3% in 5m with XRP lagging,
 ~21 months: n=452, gross +0.119%, net -0.131%/trade, t(by day) +1.77. The +0.6% version: n=50, net +0.039%, t +0.47,
 negative in the first of the sub-periods.
 Result: FAIL. They move together; no delay big enough to trade after costs.
+
+## Round 9 — gate's baseline test rebuilt to match the live bot (2026-12-19, `python live_sim.py`)
+Old gate test: 10 large coins, fixed stops, no danger zone. New (live_sim.py): main.py's rules, coin list = each day's 20
+biggest movers (344 coins), all AI-engine parameter sets. Entry filter agrees with main.score_candidate on ~11,000 candles.
+Calibration 18 Nov-18 Dec, MA 9/21, no slippage: replica -0.22 to -0.25%/trade, win 19-21%; Pi log -0.250%, win 19.0%.
+Stop fills set halfway between stop and candle close: fitted to that log, not derived.
+Fear & Greed was 5-19 the whole month, so live buys were blocked 100% of the time: the gate cannot pass in such a period.
+MA(12/26) sets never trade in main.py (30-candle window too short).

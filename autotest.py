@@ -11,7 +11,10 @@ Anything else (no file, stale, gate failed, error) => simulation only.
 
 Two kinds of strategy, two gates (both include fees + slippage):
 
- FAST (1m/15m, 10 pairs, one position at a time — how the bot trades):
+ "baseline" is what main.py runs, judged by live_sim.py (the bot's own rules and coin selection over ~60
+ coins). The AI engine can switch parameter set at any time, so EVERY set that trades must pass.
+
+ FAST (1m/15m, one position at a time):
   * out-of-sample (last 1/3) n >= MIN_OOS_TRADES and expectancy > MIN_OOS_EXP
   * full-sample expectancy > 0
   * at least 2 of 3 chronological thirds have positive expectancy
@@ -40,6 +43,7 @@ from datetime import datetime, timezone
 import pandas as pd
 
 import backtest
+import live_sim
 import signals
 
 STATE_FILE = "strategy_state.json"
@@ -53,7 +57,7 @@ WIDE_UNIVERSE = 40
 WIDE_MIN_TRADES = 150
 WIDE_MIN_T = 2.8
 CONFIG = {                  # strategy -> (interval, days, kind)
-    "baseline":          ("1m", 30, "fast"),
+    "baseline":          ("1m", 30, "live"),
     "trend_breakout":    ("15m", 90, "fast"),
     "pullback":          ("15m", 90, "fast"),
     "donchian_1h":       ("1h", 730, "slow"),
@@ -125,14 +129,45 @@ def evaluate_slow(name, symbols):
     return r
 
 
+def evaluate_live(name):
+    """Judge every parameter set the running bot may use; report the weakest one."""
+    interval, days, _ = CONFIG[name]
+    judged, silent = [], []
+    results, allowed_share = live_sim.run_all(days)
+    for params, t in results.items():
+        label = f"SL={params[0]} TP={params[1]} MA({params[2]}/{params[3]})"
+        if t.empty:
+            silent.append(label)                     # this set never places an order
+        else:
+            judged.append(dict(judge_fast(name, t), params=label))
+    if not judged:
+        why = ("no trades" if allowed_share else
+               f"no trades: BTC downtrend / Fear & Greed < {live_sim.MIN_FG} blocked live buys all {days} days")
+        return dict(strategy=name, passed=False, reason=why, n=0, buys_allowed=allowed_share)
+    worst = min(judged, key=lambda r: (r["passed"], r["oos_exp"] if r["oos_exp"] is not None else float("-inf")))
+    failed = sum(not r["passed"] for r in judged)
+    worst["passed"] = failed == 0
+    worst["reason"] = ("ok" if not failed else
+                       f"{failed}/{len(judged)} parameter sets fail; weakest {worst['params']}: {worst['reason']}")
+    worst["sets_tested"], worst["sets_without_trades"] = len(judged), silent
+    worst["buys_allowed"] = allowed_share
+    return worst
+
+
 def evaluate(name, symbols):
     interval, days, kind = CONFIG[name]
     if kind == "slow":
         return evaluate_slow(name, backtest.top_universe(WIDE_UNIVERSE))
+    if kind == "live":
+        return evaluate_live(name)
     t = backtest.run_strategy(name, interval, days, symbols, FEE, SLIP)
     if t.empty:
         return dict(strategy=name, passed=False, reason="no trades", n=0)
-    t = backtest.one_at_a_time(t)
+    return judge_fast(name, backtest.one_at_a_time(t))
+
+
+def judge_fast(name, t):
+    interval, days, _ = CONFIG[name]
     lo, hi = t.entry_time.min(), t.entry_time.max()
     split = lo + (hi - lo) * (2 / 3)
     oos = t[t.entry_time > split]
