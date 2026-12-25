@@ -324,6 +324,7 @@ def get_fear_greed():
 
 _fg_cache = {"t": 0.0, "value": None, "label": "unknown", "prev": None}
 FG_CHECK_SECS = 3600       # F&G is re-checked hourly
+FG_PAUSE_SECS = 600       # while paused, wake every 10 min (cheap: uses the cached reading)
 FG_STALE_SECS = 3 * 3600   # if the API fails, trust the last reading for up to 3h
 
 def fear_greed_hourly():
@@ -644,7 +645,10 @@ def strategy(SL=None, Target=None, percent_var=None, risk_var=None, in_trade_var
             _last_fg_pause_msg[0] = idle_msg
             status_queue.put(idle_msg)
         currently_analyzing_asset = ""
-        time.sleep(60)
+        for _ in range(FG_PAUSE_SECS // 5):      # idle; F&G itself is only re-fetched hourly
+            if not session_active:
+                break
+            time.sleep(5)
         return
     if _last_fg_pause_msg[0] is not None:
         _last_fg_pause_msg[0] = None
