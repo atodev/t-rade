@@ -1695,7 +1695,12 @@ def animate_graph(i, ax, canvas, args):
         trade_mode_label.config(text="[live]", fg="green")
     else:
         trade_mode_label.config(text="[sim]", fg="yellow")
-    throttle_var.set(f"Poll: {poll_sleep:.0f}s")
+    if in_trade:
+        throttle_var.set(f"Poll: {poll_sleep:.0f}s")      # price-check interval for the open position
+    elif _last_fg_pause_msg[0] is not None:
+        throttle_var.set("Poll: paused (F&G)")
+    else:
+        throttle_var.set("Poll: idle")
 
     # Update session counter
     if session_active and session_start_time > 0:
