@@ -319,14 +319,30 @@ def score_candidate(symbol, ma_fast, ma_slow, min_split_pct):
 
 def get_fear_greed():
     """Fetch current Fear & Greed index (0–100) from alternative.me. Returns (value, label)."""
+    v, lbl, _ = fear_greed_hourly()
+    return v, lbl
+
+_fg_cache = {"t": 0.0, "value": None, "label": "unknown", "prev": None}
+FG_CHECK_SECS = 3600       # F&G is re-checked hourly
+FG_STALE_SECS = 3 * 3600   # if the API fails, trust the last reading for up to 3h
+
+def fear_greed_hourly():
+    """(value, label, previous_value). Re-fetched at most once an hour; previous_value is the prior
+    day's reading, so value > previous_value means the index is rising."""
+    now = time.time()
+    if now - _fg_cache["t"] < FG_CHECK_SECS and _fg_cache["value"] is not None:
+        return _fg_cache["value"], _fg_cache["label"], _fg_cache["prev"]
     try:
-        req = urllib.request.Request("https://api.alternative.me/fng/?limit=1")
+        req = urllib.request.Request("https://api.alternative.me/fng/?limit=2")
         with urllib.request.urlopen(req, timeout=5) as r:
-            data = _json.loads(r.read())
-        entry = data["data"][0]
-        return int(entry["value"]), entry["value_classification"]
+            data = _json.loads(r.read())["data"]
+        cur = data[0]
+        prev = int(data[1]["value"]) if len(data) > 1 else None
+        _fg_cache.update(t=now, value=int(cur["value"]), label=cur["value_classification"], prev=prev)
     except Exception:
-        return None, "unknown"
+        if _fg_cache["value"] is None or now - _fg_cache["t"] > FG_STALE_SECS:
+            return None, "unknown", None
+    return _fg_cache["value"], _fg_cache["label"], _fg_cache["prev"]
 
 def log(dt, asset, action, trade, benchmark, qty, cost, pc, lc, consec_pc, consec_lc, ind, usdt_bal, adjm, call_count,
         pnl=0.0, split_pct=0.0, trend_dir="–", risk_score=0.0, ma_fast=9, ma_slow=21, hold_seconds=0,
@@ -576,6 +592,8 @@ def run_range_experiment(percent_var=None, in_trade_var=None):
         time.sleep(5)               # trading_loop adds another 5s
 
 _last_range_note = [None]
+_last_fg_pause_msg = [None]
+_last_fg_seen = [None]
 
 def strategy(SL=None, Target=None, percent_var=None, risk_var=None, in_trade_var=None, force_sim=False):
     global lc, pc, adjm, trade, last_asset, call_count, usdt_bal, consec_lc, consec_pc, df_log, total_pnl, total_adjm, sim_pnl
@@ -604,14 +622,34 @@ def strategy(SL=None, Target=None, percent_var=None, risk_var=None, in_trade_var
     # Do not override here — let the AI cycle through PARAM_GRID entries.
 
     # Fetch Fear & Greed once per strategy call — logged with every trade.
-    fg_value, fg_label = get_fear_greed()
-    if fg_value is not None:
-        status_queue.put(f"Fear & Greed: {fg_value} ({fg_label})")
+    fg_value, fg_label, fg_prev = fear_greed_hourly()
+    if fg_value is not None and (fg_value, fg_prev) != _last_fg_seen[0]:
+        _last_fg_seen[0] = (fg_value, fg_prev)
+        status_queue.put(f"Fear & Greed: {fg_value} ({fg_label}), previous {fg_prev}")
 
-    # 2. Fear & Greed gate: block LIVE entries during Extreme Fear (< 25).
-    #    Debrief data showed clear negative avg P&L in Extreme Fear conditions.
-    #    Sim is allowed through so the AI keeps learning in all conditions.
+    # 2. Fear & Greed gates (checked hourly):
+    #    - LIVE needs F&G >= MIN_FG (25).
+    #    - SIM needs F&G >= MIN_FG, OR F&G > FG_SIM_FLOOR (17) AND rising (momentum up) so
+    #      the sim can follow a recovery. Otherwise no entries at all. Fail closed if unavailable.
     MIN_FG = 25
+    FG_SIM_FLOOR = 17
+    fg_rising = fg_value is not None and fg_prev is not None and fg_value > fg_prev
+    sim_ok = fg_value is not None and (fg_value >= MIN_FG or (fg_value > FG_SIM_FLOOR and fg_rising))
+    if not sim_ok:
+        idle_msg = (f"Trading paused — Fear & Greed {fg_value} ({fg_label}), previous {fg_prev}. "
+                    f"Sim needs >= {MIN_FG}, or > {FG_SIM_FLOOR} and rising."
+                    if fg_value is not None else
+                    "Trading paused — Fear & Greed unavailable (fail-closed). Retrying.")
+        if idle_msg != _last_fg_pause_msg[0]:
+            _last_fg_pause_msg[0] = idle_msg
+            status_queue.put(idle_msg)
+        currently_analyzing_asset = ""
+        time.sleep(60)
+        return
+    if _last_fg_pause_msg[0] is not None:
+        _last_fg_pause_msg[0] = None
+        status_queue.put(f"Fear & Greed {fg_value} ({fg_label}) — sim trading resumed"
+                         f"{'' if fg_value >= MIN_FG else ' (momentum rising; live stays blocked < 25)'}.")
     if fg_value is not None and fg_value < MIN_FG and not force_sim:
         status_queue.put(
             f"F&G {fg_value} ({fg_label}) below {MIN_FG} — forcing sim to protect capital."
@@ -1496,8 +1534,7 @@ def create_main_window():
                            bg="#6b6f75", bd=0, sashcursor="sb_v_double_arrow")
     panes.pack(fill=tk.BOTH, expand=True)
     top_area = ttk.Frame(panes)
-    status_log_frame = ttk.LabelFrame(panes, text="Status Log (newest first) — drag the bar above to resize",
-                                      padding="6")
+    status_log_frame = ttk.Frame(panes, padding="6")
     panes.add(top_area, minsize=200, stretch="always")
     panes.add(status_log_frame, minsize=60, stretch="never")
 
